@@ -11,23 +11,23 @@
   <text x="27" y="34" class="header">Most Used Languages</text>
   <defs><clipPath id="language-bar"><rect x="27" y="65" width="276" height="8" rx="4"/></clipPath></defs>
   <rect x="27" y="65" width="276" height="8" rx="4" fill="#313244"/>
-  <g clip-path="url(#language-bar)"><rect class="fade" style="animation-delay:150ms" x="27.00" y="65" width="176.20" height="8" fill="#89b4fa"/><rect class="fade" style="animation-delay:210ms" x="203.20" y="65" width="48.82" height="8" fill="#f9e2af"/><rect class="fade" style="animation-delay:270ms" x="252.02" y="65" width="11.56" height="8" fill="#cba6f7"/><rect class="fade" style="animation-delay:330ms" x="263.59" y="65" width="11.48" height="8" fill="#fab387"/><rect class="fade" style="animation-delay:390ms" x="275.07" y="65" width="9.80" height="8" fill="#94e2d5"/><rect class="fade" style="animation-delay:450ms" x="284.87" y="65" width="9.25" height="8" fill="#a6e3a1"/></g><g class="fade" style="animation-delay:250ms">
+  <g clip-path="url(#language-bar)"><rect class="fade" style="animation-delay:150ms" x="27.00" y="65" width="173.19" height="8" fill="#89b4fa"/><rect class="fade" style="animation-delay:210ms" x="200.19" y="65" width="50.29" height="8" fill="#f9e2af"/><rect class="fade" style="animation-delay:270ms" x="250.48" y="65" width="11.92" height="8" fill="#cba6f7"/><rect class="fade" style="animation-delay:330ms" x="262.40" y="65" width="11.81" height="8" fill="#fab387"/><rect class="fade" style="animation-delay:390ms" x="274.21" y="65" width="10.07" height="8" fill="#94e2d5"/><rect class="fade" style="animation-delay:450ms" x="284.29" y="65" width="9.52" height="8" fill="#a6e3a1"/></g><g class="fade" style="animation-delay:250ms">
       <circle cx="32" cy="101" r="5" fill="#89b4fa"/>
-      <text x="43" y="101" class="language">TypeScript 63.84%</text>
+      <text x="43" y="101" class="language">TypeScript 62.75%</text>
     </g><g class="fade" style="animation-delay:320ms">
       <circle cx="176" cy="101" r="5" fill="#f9e2af"/>
-      <text x="187" y="101" class="language">JavaScript 17.69%</text>
+      <text x="187" y="101" class="language">JavaScript 18.22%</text>
     </g><g class="fade" style="animation-delay:390ms">
       <circle cx="32" cy="125" r="5" fill="#cba6f7"/>
-      <text x="43" y="125" class="language">C# 4.19%</text>
+      <text x="43" y="125" class="language">C# 4.32%</text>
     </g><g class="fade" style="animation-delay:460ms">
       <circle cx="176" cy="125" r="5" fill="#fab387"/>
-      <text x="187" y="125" class="language">SCSS 4.16%</text>
+      <text x="187" y="125" class="language">SCSS 4.28%</text>
     </g><g class="fade" style="animation-delay:530ms">
       <circle cx="32" cy="149" r="5" fill="#94e2d5"/>
-      <text x="43" y="149" class="language">Less 3.55%</text>
+      <text x="43" y="149" class="language">Less 3.65%</text>
     </g><g class="fade" style="animation-delay:600ms">
       <circle cx="176" cy="149" r="5" fill="#a6e3a1"/>
-      <text x="187" y="149" class="language">Python 3.35%</text>
+      <text x="187" y="149" class="language">Python 3.45%</text>
     </g>
 </svg>

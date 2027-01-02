@@ -15,11 +15,11 @@
     </g>
     <g class="row" style="animation-delay:230ms">
       <text x="27" y="97" class="stat-label">Total Commits:</text>
-      <text x="247" y="97" class="stat-value">589</text>
+      <text x="247" y="97" class="stat-value">598</text>
     </g>
     <g class="row" style="animation-delay:310ms">
       <text x="27" y="124" class="stat-label">Total PRs:</text>
-      <text x="247" y="124" class="stat-value">8</text>
+      <text x="247" y="124" class="stat-value">17</text>
     </g>
     <g class="row" style="animation-delay:390ms">
       <text x="27" y="151" class="stat-label">Total Issues:</text>
